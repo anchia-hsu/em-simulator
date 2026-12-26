@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024" fill="none">
+  <title>EM Simulator — Dipole</title>
+  <defs>
+    <path id="tile" d="M194 50H318C367 50 390 50 414 62C429 69.5 442.5 83 450 98C462 122 462 145 462 194V318C462 367 462 390 450 414C442.5 429 429 442.5 414 450C390 462 367 462 318 462H194C145 462 122 462 98 450C83 442.5 69.5 429 62 414C50 390 50 367 50 318V194C50 145 50 122 62 98C69.5 83 83 69.5 98 62C122 50 145 50 194 50Z"/>
+    <clipPath id="face"><use href="#tile"/></clipPath>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="engrave" filterUnits="userSpaceOnUse" x="-45" y="-45" width="90" height="90" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <linearGradient id="midnight" x1=".12" y1="0" x2=".72" y2="1">
+      <stop stop-color="#273353"/><stop offset=".42" stop-color="#101734"/>
+      <stop offset=".75" stop-color="#0b0e26"/><stop offset="1" stop-color="#080d20"/>
+    </linearGradient>
+    <radialGradient id="heat">
+      <stop stop-color="#ff6c26"/><stop offset=".24" stop-color="#ff311b" stop-opacity=".9"/>
+      <stop offset=".56" stop-color="#ff1b21" stop-opacity=".33"/><stop offset="1" stop-color="#ff0037" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool">
+      <stop stop-color="#44ceff"/><stop offset=".24" stop-color="#197cff" stop-opacity=".93"/>
+      <stop offset=".58" stop-color="#034aff" stop-opacity=".54"/><stop offset="1" stop-color="#0e43e9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1=".4" x2=".6" y2="1">
+      <stop stop-color="#f5fcff" stop-opacity=".83"/><stop offset=".15" stop-color="#c9dfff" stop-opacity=".38"/>
+      <stop offset=".5" stop-color="#879bca" stop-opacity=".22"/><stop offset=".87" stop-color="#b8d4ff" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#f0f5ff" stop-opacity=".56"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".18" x2=".84" y2="1">
+      <stop stop-color="#bfdfff" stop-opacity=".48"/><stop offset=".26" stop-color="#ceb8f9" stop-opacity=".035"/>
+      <stop offset=".55" stop-color="#ffedfb" stop-opacity="0"/><stop offset=".83" stop-color="#9caff1" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#eaefff" stop-opacity=".39"/>
+    </linearGradient>
+    <linearGradient id="stream" gradientUnits="userSpaceOnUse" x1="-235" x2="235" y1="0" y2="0">
+      <stop stop-color="#ff4026" stop-opacity=".18"/><stop offset=".24" stop-color="#ff7951"/>
+      <stop offset=".39" stop-color="#ffb694"/><stop offset=".5" stop-color="#fff5ff"/>
+      <stop offset=".64" stop-color="#ace5ff"/><stop offset=".76" stop-color="#53baff"/>
+      <stop offset="1" stop-color="#287bff" stop-opacity=".28"/>
+    </linearGradient>
+    <g id="field">
+      <path d="M-258 0H258M-100 0C-65 -65 65 -65 100 0C65 65 -65 65 -100 0Z"/>
+      <path d="M-100 0C-114 -168 114 -168 100 0C114 168 -114 168 -100 0Z"/>
+      <path d="M-100 0C-179 -346 179 -346 100 0C179 346 -179 346 -100 0Z"/>
+      <path d="M-100 0Q-191 -60 -275 -186M100 0Q191 -60 275 -186M-100 0Q-191 60 -275 186M100 0Q191 60 275 186" opacity=".72"/>
+    </g>
+    <radialGradient id="plus" cx=".5" cy=".5" r=".5" fx=".34" fy=".23">
+      <stop stop-color="#ffbc8c"/><stop offset=".31" stop-color="#ff6440"/>
+      <stop offset=".64" stop-color="#fa2b23"/><stop offset=".88" stop-color="#c20920"/>
+      <stop offset=".955" stop-color="#a70e24"/><stop offset="1" stop-color="#fa5436"/>
+    </radialGradient>
+    <radialGradient id="minus" cx=".5" cy=".5" r=".5" fx=".34" fy=".23">
+      <stop stop-color="#aff7ff"/><stop offset=".33" stop-color="#36b7ff"/>
+      <stop offset=".65" stop-color="#1171ff"/><stop offset=".9" stop-color="#0739c2"/>
+      <stop offset=".958" stop-color="#062f9b"/><stop offset="1" stop-color="#229aff"/>
+    </radialGradient>
+    <radialGradient id="key" cx=".28" cy=".17" r=".78">
+      <stop stop-color="white" stop-opacity=".85"/><stop offset=".46" stop-color="white" stop-opacity=".3"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1=".45" x2=".62" y2="1">
+      <stop stop-color="white"/><stop offset=".37" stop-color="white" stop-opacity=".23"/>
+      <stop offset=".66" stop-color="white" stop-opacity=".07"/><stop offset="1" stop-color="white" stop-opacity=".82"/>
+    </linearGradient>
+    <g id="lens">
+      <circle r="60" stroke="url(#glass)" stroke-width="1.35"/>
+      <path d="M-54 -19C-45 -57 9 -77 47 -28Q-12 -45 -54 -19Z" fill="url(#key)" opacity=".68"/>
+      <path d="M-42 33C-12 66 39 56 52 9" stroke="url(#glass)" stroke-width="2.5" filter="url(#blur)" opacity=".55"/>
+    </g>
+    <path id="positive" d="M-26 0H26M0 -26V26"/>
+    <path id="negative" d="M-26 0H26"/>
+    <style>
+      .sign {stroke-width:13;stroke-linecap:round}
+      .filament {stroke-width:3.7}
+      @media (max-width: 64px) {
+        .filament {stroke-width:6}
+        .sign {stroke-width:16}
+        .reflection {display:none}
+      }
+      @media (max-width: 32px) {
+        .sign {stroke-width:20}
+        .filament {stroke-width:8}
+        .pole {transform:scale(1.17)}
+        .ambient {display:none}
+      }
+      @media (max-width: 20px) {
+        .pole {transform:scale(1.34)}
+        .sign {stroke-width:24}
+      }
+    </style>
+  </defs>
+  <use href="#tile" y="9" fill="#010512" opacity=".31" filter="url(#soft)"/>
+  <use href="#tile" y="3" fill="#030619" opacity=".48" filter="url(#blur)"/>
+  <g clip-path="url(#face)">
+    <use href="#tile" fill="url(#midnight)"/>
+    <g transform="translate(256 256) rotate(-32)">
+      <circle cx="-123" r="212" fill="url(#heat)" opacity=".61"/>
+      <circle cx="123" r="231" fill="url(#cool)" opacity=".68"/>
+      <use stroke="url(#stream)" class="ambient" href="#field" stroke-width="10" filter="url(#soft)" opacity=".6"/>
+      <use href="#field" stroke="url(#stream)" class="filament"/>
+      <use href="#field" stroke-width="1" stroke="white" opacity=".23"/>
+      <g transform="translate(-100 0) rotate(32)">
+        <g class="pole">
+          <circle cy="11" r="62" fill="#340315" opacity=".76" filter="url(#soft)"/>
+          <circle r="61" fill="url(#plus)"/>
+          <use class="reflection" href="#lens"/>
+          <use href="#positive" class="sign" stroke="#9f0008" opacity=".5" y="2" filter="url(#engrave)"/>
+          <use href="#positive" class="sign" stroke="#fff"/>
+        </g>
+      </g>
+      <g transform="translate(100 0) rotate(32)">
+        <g class="pole">
+          <circle cy="11" r="62" fill="#000839" opacity=".8" filter="url(#soft)"/>
+          <circle r="61" fill="url(#minus)"/>
+          <use class="reflection" href="#lens"/>
+          <use href="#negative" class="sign" stroke="#00359d" opacity=".55" y="2" filter="url(#engrave)"/>
+          <use href="#negative" class="sign" stroke="#fff"/>
+        </g>
+      </g>
+    </g>
+    <use href="#tile" stroke="url(#rim)" stroke-width="10" filter="url(#soft)"/>
+    <use href="#tile" stroke="url(#edge)" stroke-width="3.6"/>
+  </g>
+</svg>
