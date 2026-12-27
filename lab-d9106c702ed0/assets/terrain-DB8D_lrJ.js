@@ -1,4 +1,4 @@
-import{Y as e,a as t,at as n,gt as r,m as i,mt as a,o,ot as s,t as u,z as l}from"./three.module-CefiaL51.js";import{c,i as d,l as f,n as p,r as m,s as h,t as g}from"./index-DHav5WaQ.js";var _=d.filter(e=>e>=0),v=`
+import{Y as e,a as t,at as n,gt as r,m as i,mt as a,o,ot as s,t as u,z as l}from"./three.module-CefiaL51.js";import{c,i as d,l as f,n as p,r as m,s as h,t as g}from"./index-DaQ0s0WC.js";var _=d.filter(e=>e>=0),v=`
   varying vec3 world;
   varying float v,relative;
   uniform bool grid,contours,axes,interior,reveal;
