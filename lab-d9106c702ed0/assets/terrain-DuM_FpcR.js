@@ -1,4 +1,4 @@
-import{t as e}from"./three.module-BBpfUb2_.js";import{Dn as t,En as n,Yn as r,Zn as i,c as a,j as o,lt as c,s,xt as l}from"./three.core-D519BI6u.js";import{B as u,H as d,V as f,i as p,n as m,r as h,t as g}from"./index-CvT7GSGN.js";var _=p.filter(e=>e>=0),v=`
+import{t as e}from"./three.module-BBpfUb2_.js";import{Dn as t,En as n,Yn as r,Zn as i,c as a,j as o,lt as c,s,xt as l}from"./three.core-D519BI6u.js";import{B as u,H as d,V as f,i as p,n as m,r as h,t as g}from"./index-DBmQD6aJ.js";var _=p.filter(e=>e>=0),v=`
   varying vec3 world;
   varying float v,relative;
   uniform bool grid,contours,axes,interior,reveal,sideView;
