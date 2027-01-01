@@ -29,7 +29,9 @@ Open a lab in your browser, change one condition and compare predictions with th
 
 **1.0.0 版採用 ad hoc 簽署，未經 Apple 公證。** 測試用 Mac 的 Gatekeeper 檢查未通過。若 macOS 阻擋開啟，請保留系統安全設定，直接使用[網頁版](https://anchia-hsu.github.io/em-simulator/lab-d9106c702ed0/)。
 
-[Mac releases · Mac 版本資訊](https://github.com/anchia-hsu/em-simulator/releases)
+**[Download v1.0.0 for Mac · 下載 Mac 版](https://github.com/anchia-hsu/em-simulator/releases/download/v1.0.0/EM-Simulator-universal.zip)**　·　[SHA-256](https://github.com/anchia-hsu/em-simulator/releases/download/v1.0.0/SHA256SUMS.txt)　·　[Release notes · 版本說明](https://github.com/anchia-hsu/em-simulator/releases/tag/v1.0.0)
+
+Unzip the file and move **EM Simulator.app** to Applications. 解壓縮後，將 **EM Simulator.app** 移至「應用程式」資料夾。
 
 The Mac app works offline. Choose **EM Simulator → Check for Updates…** to contact GitHub without signing in. Install only when ready to restart. The app verifies the update signature, version and checksum before installation. Restarting clears the current experiment.
 
